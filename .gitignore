@@ -1,0 +1,12 @@
+.pytest_cache/
+__pycache__/
+cache/
+*.csv
+*.html
+.streamlit/
+.gemini/
+.agent/
+.agents/
+brain/
+venv/
+.env
